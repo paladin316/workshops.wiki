@@ -1,0 +1,132 @@
+# Welcome to the workshops wiki! (Note this document is still in Draft - Just jotting down some ideas for now)
+
+## Goals of this Project
+The goal of this series of workshops is to help people learn how to build a Threat Research Environment to expand and learn about the various disciplines within Cyber Security. The workshops will build off of each other to demonstrate how this discipline can be leveraged in day to day operation of a Blue/Red Team member. Examples of this of research will be covered in the different workshops presented as part of this project. The first workshop is this series is to build a Threat Research System, then build upon that.
+
+### The Workshops for this project are:
+
+1. Create Analysis System (This is the foundation of this project) 
+2. Malware Analysis
+3. Red Team Operations (RTO)
+4. Forensics
+5. Cyber Threat Intelligence (CTI)
+6. Threat Hunting and Detection Engineering
+
+
+# Workshop 1 - Create Analysis System
+
+## Why are we doing this?
+Learning how to build a system like this covers various disciplines in Cyber Security and understanding these fundamentals can easily translate to other areas within the Cyber Security once you become proficient in these areas. There is also a direct relationship that links each of these areas together and that can be chained together to learn the concepts and practice end-to-end. The idea here, is if you understand the offensive techniques you can apply these to defense and vice versa. Learn the cause and effect or action/reaction, you can learn how these things work and how to identify/defend against the activity being researched. As a Red Teamer, you can learn how to apply evasion techniques to avoid being detected by the Blue Team. 
+
+### Paladin316 Active Defense Principles: 
+
+**Life-cycle of the Active Defense Process**
+
+1. Active Preparation  - what is this?
+2. Research  - what is this?
+3. Data Analysis - what is this?
+4. Defense - what is this?
+
+
+Topics:
+1. Review install scripts, talk about what they do.
+
+2. High level review of the tools and use cases 
+      * Sysmon / Splunk Logging 
+      * Malware Analysis, Norbien, CaptureBat Python 
+      * Remnux
+      * FlareVM
+      * Atomic Red Team
+      * RTO
+      * Velocirptor
+      * Threat Hunting 
+      * Detection Engineering 
+
+3. Discuss Dos and Don'ts , talk about OpSec
+      * Use a VPN to hide your true IP - why? Methods?
+      * Do not connect or interact directly with attacker infrastructure - why ?
+      * Don't tip off the Threat Actor - why?
+      * Use Open Source Intelligence (OSINT) tools to research (Yes Google can be used as OSINT)
+
+
+#  Workshop 2 - Malware Analysis
+
+**Topics:**
+
+1. StaticAnalysis 
+2. Manual Dynamic Analysis 
+3. Automated Analysis / Sandboxing
+4. Techniques
+    * OLE Analysis 
+    * PE Analysis 
+    * PDF Analysis
+    * JS Analysis - Maybe?
+    * Java Analysis - Maybe?
+    * Shellcode Analysis 
+    * Debugging (Review tools and techniques )
+    * Disassembly (Review tools and techniques )
+
+
+# Workshop 3 - Red Team Operations (RTO)
+
+**Topics**
+
+* Talk about RTO techniques and methods
+* How to perform this as part of your research 
+
+# Workshop 4 - Forensics
+
+**Topics**
+
+* Velociraptor Use Cases
+* Kape Use Case
+* Memory Analysis
+* Automate the Acquisition Process
+
+# Workshop 5 - Cyber Threat Intelligence (CTI)
+
+**Topics:**
+1. Everyday/Commodity IOCs
+    * Need to be curated and constantly maintained - why?
+    * Can go stale - why?
+    * Confidence levels - why?
+    
+2. Advance Threat Actor IOCs 
+     * High valued / High Confidence 
+     * Short lived, need to be implemented quickly - why?
+     
+3. Threat Actor TTPs
+     * Focus on behaviors
+     * Look for high confidence telemetry - why?
+     * Group behaviors - why?
+     
+5. Threat Actor Attribution
+     * Sometimes hard to prove - why?
+     * Can be used to identify next steps based on profile - why?
+     * Should be prepared in advance to handle - why?
+     * Process needs to be quick - why?
+     
+6. State of the Threat Landscape 
+    * Constantly research to identify new TTPs - why ?
+    * Trending to see where things are headed - why ?
+    * Same as it ever was, old TTP I'm a new skin - why?
+
+# Workshop 6 - Threat Hunting and Detection Engineering
+
+### Definition of Cyber Threat Hunting:
+Hunt for activity and behaviors that are not currently detected or alerted by Security Tools. To look for gaps in detection and alerting by hunting in the "in between spaces" of logged events.
+
+**Topics**
+
+* Tying it all together
+* Live Threat Hunting
+* Research Based Threat Hunting
+* Cyber Intel Based Threat Hunting
+* Active/Passive
+* Proactive/Reactive
+
+**Sources:**
+* Unknown Data/Telemetry in Known Sources
+* Unknown Data/Telemetry in unknown Sources
+* External Hunting (Exposed DBs, API Keys, Your Data in 3rd Party Sources)
+* CTI Sources, Blogs, Twitter, Internet
