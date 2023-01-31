@@ -1,8 +1,7 @@
 # Welcome to the Workshops wiki! 
 (Note this document is still in Draft - Just jotting down some ideas for now)
 
-![paladin316-quotexcf](https://user-images.githubusercontent.com/15706462/215910788-3b6843fa-89d2-4cd4-bc40-700023f53e31.png)
-
+![paladin316-quote-small](https://user-images.githubusercontent.com/15706462/215911218-117abec3-71b4-4231-9860-2f0ddedb7a28.png)
 
 
 "**Active**ly Learn Cyber Threat Offense to Improve your Cyber Threat **Defense**"
