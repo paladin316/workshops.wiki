@@ -1,4 +1,5 @@
-# Welcome to the workshops wiki! (Note this document is still in Draft - Just jotting down some ideas for now)
+# **Active**ly Learn Cyber Threat Offense to Improve your Cyber Threat **Defense**
+Welcome to the workshops wiki! (Note this document is still in Draft - Just jotting down some ideas for now)
 
 First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the projects used in this project. Without their community contributions many  projects like this one would not exist.
 Thank you to the following:
