@@ -2,14 +2,14 @@
 
 First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the projects used in this project. Without their community contributions many  projects like this one would not exist.
 Thank you to the following:
-* Remux - Lenny Zeltser and team
-* Velociraptor - Velocidex team
-* FlareVM - Flare Team 
-* AtomicRedTeam - Red Ccanary Team
-* Sysinternals - Mark Russinovich
-* sysmon-modular - Olaf Hartong
-* Norbien - Brian Baskin
-* Kape - Eric Zimmerman
+* Remux - Lenny Zeltser and team - https://github.com/REMnux
+* Velociraptor - Velocidex team - https://github.com/Velocidex/velociraptor
+* FlareVM - Flare Team - https://github.com/mandiant/flare-vm
+* AtomicRedTeam - Red Ccanary Team - https://github.com/redcanaryco/atomic-red-team
+* Sysinternals - Mark Russinovich - https://github.com/Sysinternals
+* sysmon-modular - Olaf Hartong - https://github.com/olafhartong/sysmon-modular
+* Norbien - Brian Baskin - https://github.com/Rurik/Noriben
+* Kape - Eric Zimmerman - https://github.com/EricZimmerman/KapeFiles
 * Disable Defender Script - https://github.com/jeremybeaume/tools/blob/master/disable-defender.ps1
 
 ## Goals of this Project
