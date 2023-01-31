@@ -1,6 +1,10 @@
 # Welcome to the Workshops wiki! 
 (Note this document is still in Draft - Just jotting down some ideas for now)
 
+![paladin316-quotexcf](https://user-images.githubusercontent.com/15706462/215910788-3b6843fa-89d2-4cd4-bc40-700023f53e31.png)
+
+
+
 "**Active**ly Learn Cyber Threat Offense to Improve your Cyber Threat **Defense**"
 
 First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the projects used in this project. Without their community contributions many  projects like this one would not exist.
