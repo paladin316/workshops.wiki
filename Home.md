@@ -86,8 +86,13 @@ Topics:
 
 **Topics**
 
+* What is Red Teaming vs Pentesting?
 * Talk about RTO techniques and methods
+* RTO Scenario Planning
+  - Establish Goals & objectives 
+  - What does winning look like?
 * How to perform this as part of your research 
+  - Threat Emulation vs Threat Scenario Development 
 
 
 
