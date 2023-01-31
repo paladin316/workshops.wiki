@@ -1,6 +1,6 @@
 # Welcome to the workshops wiki! (Note this document is still in Draft - Just jotting down some ideas for now)
 
-First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the project used in this project. 
+First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the project used in this project. Without the community contributions many of these projects would not exist.
 * Remux - Lenny Zeltser and team
 * Velociraptor - Velocidex team
 * FlareVM - Flare Team 
@@ -10,7 +10,9 @@ First off, I would like to give a Big **Thanks** to those in the community who e
 * Norbien - Brian Baskin
 
 ## Goals of this Project
-The goal of this series of workshops is to help people learn how to build a Threat Research Environment to expand and learn about the various disciplines within Cyber Security. The workshops will build off of each other to demonstrate how this discipline can be leveraged in day to day operation of a Blue/Red Team member. Examples of this of research will be covered in the different workshops presented as part of this project. The first workshop is this series is to build a Threat Research System, then build upon that.
+The goal of this series of workshops is to help people learn how to build a Threat Research Environment to expand and learn about the various disciplines within Cyber Security. A secondary goal, is to build this system with little to no investment costs. Aside from already having a monitor, keyboard and mouse, the hardware I used for this project cost $200. Everything else used in this project is free!
+
+The workshops will build off of each other to demonstrate how this discipline can be leveraged in day to day operation of a Blue/Red Team member. Examples of this of research will be covered in the different workshops presented as part of this project. The first workshop is this series is to build a Threat Research System, then build upon that.
 
 ### The Workshops for this project are:
 
