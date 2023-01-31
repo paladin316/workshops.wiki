@@ -61,6 +61,7 @@ Topics:
       * Use Open Source Intelligence (OSINT) tools to research (Yes Google can be used as OSINT)
 
 
+
 #  Workshop 2 - Malware Analysis
 
 **Topics:**
@@ -79,12 +80,15 @@ Topics:
     * Disassembly (Review tools and techniques )
 
 
+
 # Workshop 3 - Red Team Operations (RTO)
 
 **Topics**
 
 * Talk about RTO techniques and methods
 * How to perform this as part of your research 
+
+
 
 # Workshop 4 - Forensics
 
@@ -94,6 +98,8 @@ Topics:
 * Kape Use Case
 * Memory Analysis
 * Automate the Acquisition Process
+
+
 
 # Workshop 5 - Cyber Threat Intelligence (CTI)
 
@@ -122,6 +128,8 @@ Topics:
     * Constantly research to identify new TTPs - why ?
     * Trending to see where things are headed - why ?
     * Same as it ever was, old TTP I'm a new skin - why?
+
+
 
 # Workshop 6 - Threat Hunting and Detection Engineering
 
