@@ -9,6 +9,7 @@ Thank you to the following:
 * Sysinternals - Mark Russinovich
 * sysmon-modular - Olaf Hartong
 * Norbien - Brian Baskin
+* Kape - Eric Zimmerman
 
 ## Goals of this Project
 The goal of this series of workshops is to help people learn how to build a Threat Research Environment to expand and learn about the various disciplines within Cyber Security. A secondary goal, is to build this system with little to no investment costs. Aside from already having a monitor, keyboard and mouse, the hardware I used for this project cost $200. Everything else used in this project is free!
