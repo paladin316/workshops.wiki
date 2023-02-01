@@ -1,7 +1,7 @@
 # Welcome to the Workshops wiki! 
 (Note this document is still in Draft - Just jotting down some ideas for now)
 
-![paladin316-quote-small](https://user-images.githubusercontent.com/15706462/215911218-117abec3-71b4-4231-9860-2f0ddedb7a28.png width="100" height="100")
+<img src="https://user-images.githubusercontent.com/15706462/215911218-117abec3-71b4-4231-9860-2f0ddedb7a28.png" width=50% height=50%>
 
 
 First off, I would like to give a Big **Thanks** to those in the community who either developed or contributed to the projects used in this project. Without their community contributions many  projects like this one would not exist.
