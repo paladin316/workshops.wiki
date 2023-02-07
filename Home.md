@@ -22,7 +22,7 @@ The goal of this series of workshops is to help people learn how to build a Thre
 
 Here are the specs for the system I used to build this project. I found this one on Amazon, the first mini pc I tested cost $150 but had a smaller hard drive that would not be enough for this project unless you added in a USB drive to supplement drive storage space:
 
-* Lenovo ThinkCentre M900 Tiny Desktop
+* Lenovo ThinkCentre M900 Tiny Desktop - Example: [This is the system I used for this project](https://www.amazon.com/Lenovo-ThinkCentre-M900-Tiny-Desktop/dp/B084X4JVNL/ref=sr_1_4?keywords=lenovo+tiny&qid=1675185661&sr=8-4)
 * Quad Core i7 6700T 2.8Ghz
 * 16GB DDR4
 * 512GB SSD Hard Drive
