@@ -30,8 +30,8 @@ Here are the specs for the system I used to build this project. I found this one
 The workshops will build off of each other to demonstrate how this discipline can be leveraged in day to day operation of a Blue/Red Team member. Examples of this of research will be covered in the different workshops presented as part of this project. The first workshop is this series is to build a Threat Research System, then build upon that.
 
 **Minimum System Requirements:**
-Disk Space >= 200GB
-Memory >=8GB
+* Disk Space >= 200GB
+* Memory >=8GB
 
 ### The Workshops for this project are:
 
