@@ -45,6 +45,8 @@ The workshops will build off of each other to demonstrate how this discipline ca
 
 # Workshop 1 - Create Analysis System
 
+**Note: Here are the installation steps for building out the [Threat Research Analysis System](https://github.com/paladin316/workshops). This is prerequisite for Workshop 2.**
+
 ## Why are we doing this?
 Learning how to build a system like this covers various disciplines in Cyber Security and understanding these fundamentals can easily translate to other areas within the Cyber Security once you become proficient in these areas. There is also a direct relationship that links each of these areas together and that can be chained together to learn the concepts and practice end-to-end. The idea here, is if you understand the offensive techniques you can apply these to defense and vice versa. Learn the cause and effect or action/reaction, you can learn how these things work and how to identify/defend against the activity being researched. As a Red Teamer, you can learn how to apply evasion techniques to avoid being detected by the Blue Team. 
 
