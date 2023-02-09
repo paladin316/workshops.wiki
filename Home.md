@@ -122,9 +122,18 @@ Topics:
 
 * Velociraptor Use Cases
 * Kape Use Case
-* Memory Analysis
-* Automate the Acquisition Process
+- How to use Kape and the various Utilities (Theses utilities can be used with or without Kape so this process if very useful of - knowing the How and Why)
+- Talk about the various artifacts that can be obtained and why you want them (Processes the artifacts like - MFT,AppCache,ShimCache, and User Browser , etc…)
 
+* Memory Analysis
+- Memory acquisition process
+- Type of tools used (Rekall, Volatility, etc)
+- When, how and why to use one vs the other
+- File Carving techniques and tools 
+
+* Automate the Acquisition Process
+- How to automate the acquisition process for both physical and memory artifacts
+- Why this is important part of the process and the various ways to do this. Traditional forensic is typically not agile but for Cyber Incident Response it needs to be agile to assist IR with the meantime to respond approach. Preparation is key for this step in the process.
 
 
 # Workshop 5 - Cyber Threat Intelligence (CTI)
